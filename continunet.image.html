@@ -8,14 +8,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>continunet.image &mdash; ContinUNet v0.10 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=ccb7d911"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -81,7 +81,7 @@
 <p>Models for pre-processing FITS image data.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="continunet.image.fits.FitsImage">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">continunet.image.fits.</span></span><span class="sig-name descname"><span class="pre">FitsImage</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">path</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/fits.html#FitsImage"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.fits.FitsImage" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">continunet.image.fits.</span></span><span class="sig-name descname"><span class="pre">FitsImage</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">path</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/fits.html#FitsImage"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.fits.FitsImage" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">ABC</span></code></p>
 <p>Abstract model for an image imported from FITS format.</p>
 <dl class="py method">
@@ -106,7 +106,7 @@
 
 <dl class="py class">
 <dt class="sig sig-object py" id="continunet.image.fits.ImageSquare">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">continunet.image.fits.</span></span><span class="sig-name descname"><span class="pre">ImageSquare</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/fits.html#ImageSquare"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.fits.ImageSquare" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">continunet.image.fits.</span></span><span class="sig-name descname"><span class="pre">ImageSquare</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/fits.html#ImageSquare"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.fits.ImageSquare" title="Link to this definition"></a></dt>
 <dd><p>Bases: <a class="reference internal" href="#continunet.image.fits.FitsImage" title="continunet.image.fits.FitsImage"><code class="xref py py-class docutils literal notranslate"><span class="pre">FitsImage</span></code></a></p>
 <p>Model for a 2D FITS image.</p>
 </dd></dl>
@@ -118,7 +118,7 @@
 images from the network.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="continunet.image.processing.PostProcessor">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">continunet.image.processing.</span></span><span class="sig-name descname"><span class="pre">PostProcessor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">reconstructed_image</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pre_processed_image</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">threshold</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigma_snr</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rms_box</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">clean_maps</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">continunet.image.processing.</span></span><span class="sig-name descname"><span class="pre">PostProcessor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">reconstructed_image</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">ndarray</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pre_processed_image</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">threshold</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigma_snr</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rms_box</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">clean_maps</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Post-processes the output of the neural network, generating segmentation
 maps and source catalogues.</p>
@@ -130,7 +130,7 @@ maps and source catalogues.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="continunet.image.processing.PostProcessor.calculate_ellipse_area">
-<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">calculate_ellipse_area</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">bmaj</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bmin</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor.calculate_ellipse_area"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor.calculate_ellipse_area" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">calculate_ellipse_area</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">bmaj</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bmin</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor.calculate_ellipse_area"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor.calculate_ellipse_area" title="Link to this definition"></a></dt>
 <dd><p>Function to calculate the area of an ellipse.</p>
 </dd></dl>
 
@@ -211,7 +211,7 @@ local noise estimate even in presence of small-scale variations.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="continunet.image.processing.PostProcessor.convert_orientation_to_position_angle">
-<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">convert_orientation_to_position_angle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">orientation</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor.convert_orientation_to_position_angle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor.convert_orientation_to_position_angle" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">convert_orientation_to_position_angle</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">orientation</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor.convert_orientation_to_position_angle"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor.convert_orientation_to_position_angle" title="Link to this definition"></a></dt>
 <dd><p>Convert the orientation of the source to position angle in degrees.</p>
 </dd></dl>
 
@@ -379,7 +379,7 @@ Only binary segmentation maps are currently supported.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="continunet.image.processing.PostProcessor.pad_to_target_shape">
-<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">pad_to_target_shape</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">array</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">target_shape</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor.pad_to_target_shape"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor.pad_to_target_shape" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">pad_to_target_shape</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">array</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">target_shape</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor.pad_to_target_shape"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor.pad_to_target_shape" title="Link to this definition"></a></dt>
 <dd><p>Pad the array to match the target shape.</p>
 </dd></dl>
 
@@ -391,7 +391,7 @@ Only binary segmentation maps are currently supported.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="continunet.image.processing.PostProcessor.sum_array">
-<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">sum_array</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">array</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor.sum_array"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor.sum_array" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">sum_array</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">array</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PostProcessor.sum_array"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PostProcessor.sum_array" title="Link to this definition"></a></dt>
 <dd><p>Sum the array.</p>
 </dd></dl>
 
@@ -399,7 +399,7 @@ Only binary segmentation maps are currently supported.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="continunet.image.processing.PreProcessor">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">continunet.image.processing.</span></span><span class="sig-name descname"><span class="pre">PreProcessor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">image</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">layers</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">4</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PreProcessor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PreProcessor" title="Link to this definition"></a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">continunet.image.processing.</span></span><span class="sig-name descname"><span class="pre">PreProcessor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">image</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">layers</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">4</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/continunet/image/processing.html#PreProcessor"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#continunet.image.processing.PreProcessor" title="Link to this definition"></a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <p>Pre-process image data for inference.</p>
 <dl class="py method">
