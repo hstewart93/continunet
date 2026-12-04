@@ -821,7 +821,7 @@
 
 <span class="sd">        """</span>
         <span class="n">peak_flux</span> <span class="o">=</span> <span class="n">properties</span><span class="p">[</span><span class="s2">"max_intensity"</span><span class="p">]</span>  <span class="c1"># Jy/beam</span>
-        <span class="n">integrated_flux</span> <span class="o">=</span> <span class="n">properties</span><span class="p">[</span><span class="s2">"intensity_sum_corrected"</span><span class="p">]</span>  <span class="c1"># Jy</span>
+        <span class="n">integrated_flux</span> <span class="o">=</span> <span class="n">properties</span><span class="p">[</span><span class="s2">"image_intensity"</span><span class="p">]</span>  <span class="c1"># Jy</span>
 
         <span class="k">for</span> <span class="n">source_index</span><span class="p">,</span> <span class="n">source</span> <span class="ow">in</span> <span class="n">properties</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
             <span class="n">coords</span> <span class="o">=</span> <span class="n">source</span><span class="p">[</span><span class="s2">"coords"</span><span class="p">]</span>
@@ -844,7 +844,7 @@
         <span class="c1"># sigma_integrated = sigma_integrated * correction_factor  # Jy</span>
 
         <span class="c1"># calculate SNR for peak and integrated flux</span>
-        <span class="n">snr_peak</span> <span class="o">=</span> <span class="n">peak_flux</span> <span class="o">/</span> <span class="n">properties</span><span class="p">[</span><span class="s2">"sigma_peak"</span><span class="p">]</span>
+        <span class="n">snr_peak</span> <span class="o">=</span> <span class="n">peak_flux</span> <span class="o">/</span> <span class="n">local_rms</span>
         <span class="n">snr_integrated</span> <span class="o">=</span> <span class="n">integrated_flux</span> <span class="o">/</span> <span class="n">sigma_integrated</span>
 
         <span class="k">return</span> <span class="n">n_beams</span><span class="p">,</span> <span class="n">sigma_integrated</span><span class="p">,</span> <span class="n">snr_peak</span><span class="p">,</span> <span class="n">snr_integrated</span></div>
