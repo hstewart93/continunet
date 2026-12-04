@@ -672,7 +672,7 @@ class PostProcessor:
 
         """
         peak_flux = properties["max_intensity"]  # Jy/beam
-        integrated_flux = properties["image_intensity"]  # Jy
+        integrated_flux = properties["intensity_sum_corrected"]  # Jy
 
         for source_index, source in properties.iterrows():
             coords = source["coords"]
@@ -695,7 +695,7 @@ class PostProcessor:
         # sigma_integrated = sigma_integrated * correction_factor  # Jy
 
         # calculate SNR for peak and integrated flux
-        snr_peak = peak_flux / local_rms
+        snr_peak = peak_flux / properties["sigma_peak"]
         snr_integrated = integrated_flux / sigma_integrated
 
         return n_beams, sigma_integrated, snr_peak, snr_integrated
